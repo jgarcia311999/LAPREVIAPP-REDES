@@ -1,0 +1,42 @@
+{
+  "id": "socialdeck_08",
+  "juego": "socialdeck",
+  "descripcion": "Las 4 cartas más peligrosas de SocialDeck 🔥 ¿Cuál no harías nunca?\n\n#previa #juegosdefiesta #planconamigos #lapreviapp #findesemana",
+  "slides": [
+    {
+      "plantilla": "portada",
+      "titulo": "Las 4 cartas más peligrosas de SocialDeck",
+      "subtitulo": "Desliza si te atreves",
+      "swipe": "Desliza"
+    },
+    {
+      "plantilla": "carta",
+      "tipo": "PREGUNTA",
+      "texto": "¿A quién de tus contactos no le escribirías nunca… pero tienes ganas?",
+      "pie": "Carta 1/4"
+    },
+    {
+      "plantilla": "carta",
+      "tipo": "CASTIGO",
+      "texto": "Enseña tu tiempo de pantalla de esta semana. Sin excusas.",
+      "pie": "Carta 2/4"
+    },
+    {
+      "plantilla": "carta",
+      "tipo": "CONFESIÓN",
+      "texto": "Cuenta lo último que hiciste que tus padres no saben.",
+      "pie": "Carta 3/4"
+    },
+    {
+      "plantilla": "carta",
+      "tipo": "VOTA A",
+      "texto": "¿Quién de tus amigos guarda más secretos?",
+      "pie": "Carta 4/4 · etiquétalo"
+    },
+    {
+      "plantilla": "cta",
+      "titulo": "¿Quieres más cartas?",
+      "subtitulo": "Cientos más en SocialDeck. Pon los nombres y la app hace el resto."
+    }
+  ]
+}

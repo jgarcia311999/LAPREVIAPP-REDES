@@ -1,0 +1,42 @@
+{
+  "id": "socialdeck_06",
+  "juego": "socialdeck",
+  "descripcion": "Cartas para la cena de empresa 🎄 Etiqueta a tu compi más peligroso\n\n#previa #juegosdefiesta #planconamigos #lapreviapp #findesemana",
+  "slides": [
+    {
+      "plantilla": "portada",
+      "titulo": "Cartas para la cena de empresa",
+      "subtitulo": "Úsalas con cabeza (o no)",
+      "swipe": "Desliza"
+    },
+    {
+      "plantilla": "carta",
+      "tipo": "PREGUNTA",
+      "texto": "¿Qué compañero de trabajo te cae mejor de lo que admites?",
+      "pie": "Carta 1/4"
+    },
+    {
+      "plantilla": "carta",
+      "tipo": "CONFESIÓN",
+      "texto": "Cuenta la excusa más creativa que has puesto para no ir a una reunión.",
+      "pie": "Carta 2/4"
+    },
+    {
+      "plantilla": "carta",
+      "tipo": "QUIÉN ES MÁS PROBABLE",
+      "texto": "¿Quién de tu oficina acabaría cantando en el karaoke sin que se lo pidan?",
+      "pie": "Carta 3/4"
+    },
+    {
+      "plantilla": "carta",
+      "tipo": "CASTIGO",
+      "texto": "Pon la foto de tu mascota de perfil en el chat del trabajo un día entero.",
+      "pie": "Carta 4/4"
+    },
+    {
+      "plantilla": "cta",
+      "titulo": "¿Quieres más cartas?",
+      "subtitulo": "Cientos más en SocialDeck. Pon los nombres y la app hace el resto."
+    }
+  ]
+}

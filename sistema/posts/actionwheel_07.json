@@ -1,0 +1,46 @@
+{
+  "id": "actionwheel_07",
+  "juego": "actionwheel",
+  "descripcion": "Ruleta de Navidad: para sin mirar 🎡 ¿Cuál te ha tocado?\n\n#previa #retos #lapreviapp #findesemana",
+  "slides": [
+    {
+      "plantilla": "portada",
+      "titulo": "Ruleta de Navidad: para sin mirar",
+      "subtitulo": "4 ruletas. Desliza rápido y para sin mirar.",
+      "swipe": "Gira"
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA DE RETOS",
+      "categoria": "RETOS",
+      "numero": 11,
+      "texto": "Ponte algo navideño y no te lo quites en toda la noche."
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA DE GUERRA",
+      "categoria": "GUERRA",
+      "numero": 34,
+      "texto": "Reta a quien te pasó esto: el que tenga el árbol más feo, pierde. Fotos en comentarios."
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA PICANTE",
+      "categoria": "PICANTE",
+      "numero": 26,
+      "texto": "Cuenta en comentarios con quién te besarías bajo el muérdago (con pistas)."
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA DE BEBER",
+      "categoria": "BEBER",
+      "numero": 23,
+      "texto": "Brinda por el regalo más feo que te han hecho."
+    },
+    {
+      "plantilla": "cta",
+      "titulo": "Gira la ruleta de verdad",
+      "subtitulo": "ActionWheel en LaPreviapp: 4 ruletas, cientos de retos. Lo que salga, sale."
+    }
+  ]
+}

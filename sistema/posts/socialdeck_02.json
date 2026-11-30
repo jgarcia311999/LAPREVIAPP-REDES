@@ -1,0 +1,42 @@
+{
+  "id": "socialdeck_02",
+  "juego": "socialdeck",
+  "descripcion": "Cartas para romper el hielo 🧊 ¿Cuál te tocaría a ti?\n\n#previa #juegosdefiesta #planconamigos #lapreviapp #findesemana",
+  "slides": [
+    {
+      "plantilla": "portada",
+      "titulo": "Cartas para romper el hielo",
+      "subtitulo": "¿Cuál te tocaría a ti?",
+      "swipe": "Desliza"
+    },
+    {
+      "plantilla": "carta",
+      "tipo": "PREGUNTA",
+      "texto": "¿Cuál es la primera impresión que das y que no tiene nada que ver contigo?",
+      "pie": "Carta 1/4"
+    },
+    {
+      "plantilla": "carta",
+      "tipo": "VOTA A",
+      "texto": "¿Quién de tus amigos llega siempre tarde y encima con excusa?",
+      "pie": "Carta 2/4 · etiquétalo"
+    },
+    {
+      "plantilla": "carta",
+      "tipo": "CASTIGO",
+      "texto": "Lee en voz alta el último audio que te mandaron… imitando la voz.",
+      "pie": "Carta 3/4"
+    },
+    {
+      "plantilla": "carta",
+      "tipo": "QUIÉN ES MÁS PROBABLE",
+      "texto": "¿Quién de tu grupo acabaría la noche haciendo amigos en la cola del baño?",
+      "pie": "Carta 4/4"
+    },
+    {
+      "plantilla": "cta",
+      "titulo": "¿Quieres más cartas?",
+      "subtitulo": "Cientos más en SocialDeck. Pon los nombres y la app hace el resto."
+    }
+  ]
+}

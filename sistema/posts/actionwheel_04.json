@@ -1,0 +1,46 @@
+{
+  "id": "actionwheel_04",
+  "juego": "actionwheel",
+  "descripcion": "Desliza y no hagas trampa 🎡 ¿Cuál te ha tocado?\n\n#previa #retos #lapreviapp #findesemana",
+  "slides": [
+    {
+      "plantilla": "portada",
+      "titulo": "Desliza y no hagas trampa",
+      "subtitulo": "4 ruletas. Desliza rápido y para sin mirar.",
+      "swipe": "Gira"
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA DE RETOS",
+      "categoria": "RETOS",
+      "numero": 17,
+      "texto": "Habla como un presentador de telediario durante el próximo minuto."
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA DE GUERRA",
+      "categoria": "GUERRA",
+      "numero": 4,
+      "texto": "Tú contra quien te ha enviado esto: el primero que publique una historia, gana."
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA PICANTE",
+      "categoria": "PICANTE",
+      "numero": 26,
+      "texto": "Confiesa en comentarios tu red flag más grande."
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA DE BEBER",
+      "categoria": "BEBER",
+      "numero": 25,
+      "texto": "Brinda por tu peor decisión del año. Y cuéntala."
+    },
+    {
+      "plantilla": "cta",
+      "titulo": "Gira la ruleta de verdad",
+      "subtitulo": "ActionWheel en LaPreviapp: 4 ruletas, cientos de retos. Lo que salga, sale."
+    }
+  ]
+}

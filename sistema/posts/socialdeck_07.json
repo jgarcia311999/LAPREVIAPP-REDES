@@ -1,0 +1,42 @@
+{
+  "id": "socialdeck_07",
+  "juego": "socialdeck",
+  "descripcion": "Cartas para la previa de Nochebuena 🎅 ¿Cuál te da más miedo?\n\n#previa #juegosdefiesta #planconamigos #lapreviapp #findesemana",
+  "slides": [
+    {
+      "plantilla": "portada",
+      "titulo": "Cartas para la previa de Nochebuena",
+      "subtitulo": "Antes de la cena familiar",
+      "swipe": "Desliza"
+    },
+    {
+      "plantilla": "carta",
+      "tipo": "PREGUNTA",
+      "texto": "¿Qué pregunta de tu familia en Navidad te da más miedo este año?",
+      "pie": "Carta 1/4"
+    },
+    {
+      "plantilla": "carta",
+      "tipo": "VOTA A",
+      "texto": "¿Quién de tu familia sacará el tema que nadie quiere?",
+      "pie": "Carta 2/4 · etiquétalo"
+    },
+    {
+      "plantilla": "carta",
+      "tipo": "CASTIGO",
+      "texto": "Manda un «te quiero» al grupo familiar sin explicar nada.",
+      "pie": "Carta 3/4"
+    },
+    {
+      "plantilla": "carta",
+      "tipo": "CONFESIÓN",
+      "texto": "Cuenta el peor regalo que has recibido y cómo pusiste cara de que te gustaba.",
+      "pie": "Carta 4/4"
+    },
+    {
+      "plantilla": "cta",
+      "titulo": "¿Quieres más cartas?",
+      "subtitulo": "Cientos más en SocialDeck. Pon los nombres y la app hace el resto."
+    }
+  ]
+}

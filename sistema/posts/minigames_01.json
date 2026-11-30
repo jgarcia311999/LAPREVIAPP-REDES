@@ -1,0 +1,33 @@
+{
+  "id": "minigames_01",
+  "juego": "minigames",
+  "descripcion": "Minijuego de la semana: ¿Qué hay en mi caja? 📦 Guárdalo para la próxima previa.\n\n¿Qué regla pondrías tú? Te leemos 👇\n\n#previa #juegosdefiesta #planconamigos #lapreviapp",
+  "slides": [
+    {
+      "plantilla": "portada",
+      "titulo": "Minijuego de la semana",
+      "subtitulo": "Para cuando la previa se queda plana. Guárdalo para el finde.",
+      "emoji": "",
+      "swipe": "Cómo se juega"
+    },
+    {
+      "plantilla": "reglas",
+      "etiqueta": "MINIJUEGO · 3+ JUGADORES",
+      "nombre": "¿Qué hay en mi caja?",
+      "objetivo": "Adivina la regla secreta que decide qué cosas entran en la caja.",
+      "pasos": [
+        "Uno es el «dueño de la caja» y piensa una regla secreta.",
+        "Los demás preguntan por turnos: «¿Puedo meter un elefante en tu caja?»",
+        "El dueño solo responde «sí, entra» o «no, no entra».",
+        "Quien adivine la regla gana la ronda y pasa a ser el nuevo dueño."
+      ],
+      "ejemplo": "Ejemplo de regla: «solo entran cosas que empiezan por M»"
+    },
+    {
+      "plantilla": "cta",
+      "titulo": "+30 minijuegos",
+      "subtitulo": "De grupo y de cartas, todos explicados en LaPreviapp MiniGames. Tú juegas, la app te lo explica.",
+      "emoji": ""
+    }
+  ]
+}

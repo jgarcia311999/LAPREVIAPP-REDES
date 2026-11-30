@@ -1,0 +1,46 @@
+{
+  "id": "actionwheel_01",
+  "juego": "actionwheel",
+  "descripcion": "4 ruletas, 4 retos. Desliza rápido y para sin mirar 🎡 ¿Cuál te ha tocado?\n\n#previa #retos #juegosdefiesta #lapreviapp",
+  "slides": [
+    {
+      "plantilla": "portada",
+      "titulo": "4 ruletas. Para sin mirar",
+      "subtitulo": "Desliza rápido y donde caigas, eso te toca. Sin re-giro.",
+      "swipe": "Gira"
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA DE RETOS",
+      "categoria": "RETOS",
+      "numero": 35,
+      "texto": "Imita a Chiquito durante 10 segundos. Si te ríes, empiezas otra vez."
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA DE GUERRA",
+      "categoria": "GUERRA",
+      "numero": 16,
+      "texto": "Tú contra quien te ha enviado esto: el que tarde más en contestar, pierde."
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA PICANTE",
+      "categoria": "PICANTE",
+      "numero": 9,
+      "texto": "Abre el chat con tu crush (o tu ex) y lee en voz alta el último mensaje que le mandaste."
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA DE BEBER",
+      "categoria": "BEBER",
+      "numero": 27,
+      "texto": "Brinda por lo peor que te ha pasado esta semana y cuéntalo en comentarios."
+    },
+    {
+      "plantilla": "cta",
+      "titulo": "Gira la ruleta de verdad",
+      "subtitulo": "ActionWheel en LaPreviapp: 4 ruletas, cientos de retos. Lo que salga, sale."
+    }
+  ]
+}

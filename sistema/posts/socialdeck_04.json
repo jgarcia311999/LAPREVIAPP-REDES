@@ -1,0 +1,42 @@
+{
+  "id": "socialdeck_04",
+  "juego": "socialdeck",
+  "descripcion": "Para cuando la previa está muerta 💀 ¿Cuál pondrías primero?\n\n#previa #juegosdefiesta #planconamigos #lapreviapp #findesemana",
+  "slides": [
+    {
+      "plantilla": "portada",
+      "titulo": "Cartas para cuando la previa está muerta",
+      "subtitulo": "Una de estas y se anima seguro",
+      "swipe": "Desliza"
+    },
+    {
+      "plantilla": "carta",
+      "tipo": "PREGUNTA",
+      "texto": "¿Cuál es la canción que no reconocerías en público que te sabes entera?",
+      "pie": "Carta 1/4"
+    },
+    {
+      "plantilla": "carta",
+      "tipo": "CASTIGO",
+      "texto": "Pon esa canción ahora mismo a todo volumen. Sin bajar.",
+      "pie": "Carta 2/4"
+    },
+    {
+      "plantilla": "carta",
+      "tipo": "VOTA A",
+      "texto": "¿Quién de tus amigos es el alma de la fiesta… hasta las 12?",
+      "pie": "Carta 3/4 · etiquétalo"
+    },
+    {
+      "plantilla": "carta",
+      "tipo": "QUIÉN ES MÁS PROBABLE",
+      "texto": "¿Quién de tu grupo se quedaría dormido en el sofá antes de salir?",
+      "pie": "Carta 4/4"
+    },
+    {
+      "plantilla": "cta",
+      "titulo": "¿Quieres más cartas?",
+      "subtitulo": "Cientos más en SocialDeck. Pon los nombres y la app hace el resto."
+    }
+  ]
+}

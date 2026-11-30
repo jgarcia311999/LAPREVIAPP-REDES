@@ -1,0 +1,48 @@
+{
+  "id": "socialdeck_01",
+  "juego": "socialdeck",
+  "descripcion": "¿Cuál te tocaría a ti? 👀 Etiqueta a quien no se libraría de la 2️⃣\n\nSocialDeck: abres, pones nombres y a jugar. Sin reglas raras.\n\n#previa #juegosdefiesta #planconamigos #lapreviapp #findesemana",
+  "slides": [
+    {
+      "plantilla": "portada",
+      "titulo": "4 cartas que van a liar tu previa",
+      "subtitulo": "¿Cuál te tocaría a ti?",
+      "emoji": "",
+      "swipe": "Desliza"
+    },
+    {
+      "plantilla": "carta",
+      "tipo": "PREGUNTA",
+      "emoji": "",
+      "texto": "Cuenta la peor excusa que has usado para no quedar.",
+      "pie": "Carta 1/4"
+    },
+    {
+      "plantilla": "carta",
+      "tipo": "VOTA A",
+      "emoji": "",
+      "texto": "¿Quién de tus amigos se tatuaría algo sin saber lo que significa?",
+      "pie": "Carta 2/4 · etiquétalo"
+    },
+    {
+      "plantilla": "carta",
+      "tipo": "CASTIGO",
+      "emoji": "",
+      "texto": "Enseña la última foto de tu galería. Sin borrar nada antes.",
+      "pie": "Carta 3/4"
+    },
+    {
+      "plantilla": "carta",
+      "tipo": "QUIÉN ES MÁS PROBABLE",
+      "emoji": "",
+      "texto": "¿Quién de tu grupo fingiría una llamada para escapar de una cita?",
+      "pie": "Carta 4/4 · etiquétalo"
+    },
+    {
+      "plantilla": "cta",
+      "titulo": "¿Quieres más cartas?",
+      "subtitulo": "Cientos más en SocialDeck. Pon los nombres y la app hace el resto.",
+      "emoji": ""
+    }
+  ]
+}

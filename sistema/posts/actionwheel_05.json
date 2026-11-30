@@ -1,0 +1,46 @@
+{
+  "id": "actionwheel_05",
+  "juego": "actionwheel",
+  "descripcion": "Tu número decide tu noche 🎡 ¿Cuál te ha tocado?\n\n#previa #retos #lapreviapp #findesemana",
+  "slides": [
+    {
+      "plantilla": "portada",
+      "titulo": "Tu número decide tu noche",
+      "subtitulo": "4 ruletas. Desliza rápido y para sin mirar.",
+      "swipe": "Gira"
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA DE RETOS",
+      "categoria": "RETOS",
+      "numero": 9,
+      "texto": "Hazte un peinado nuevo en 30 segundos y no lo toques hasta salir."
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA DE GUERRA",
+      "categoria": "GUERRA",
+      "numero": 6,
+      "texto": "Reta a quien te pasó esto a una partida de piedra, papel o tijera por mensaje."
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA PICANTE",
+      "categoria": "PICANTE",
+      "numero": 30,
+      "texto": "Pon un emoji de fuego en la última historia de tu crush."
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA DE BEBER",
+      "categoria": "BEBER",
+      "numero": 1,
+      "texto": "Brinda por alguien que te debe dinero."
+    },
+    {
+      "plantilla": "cta",
+      "titulo": "Gira la ruleta de verdad",
+      "subtitulo": "ActionWheel en LaPreviapp: 4 ruletas, cientos de retos. Lo que salga, sale."
+    }
+  ]
+}

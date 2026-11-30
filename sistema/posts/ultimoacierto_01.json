@@ -1,0 +1,142 @@
+{
+  "id": "ultimoacierto_01",
+  "juego": "ultimoacierto",
+  "descripcion": "Reto de la semana 🃏 Decide ANTES de deslizar. ¿En qué fase has caído? Comenta 1, 2, 3, 4 o 🏆\n\nCada semana una partida nueva.\n\n#previa #juegodecartas #reto #lapreviapp #findesemana",
+  "slides": [
+    {
+      "plantilla": "portada",
+      "titulo": "4 cartas. 4 decisiones. Casi nadie llega al final.",
+      "subtitulo": "Decide antes de deslizar y comenta hasta dónde llegas.",
+      "emoji": "",
+      "swipe": "Empieza la partida"
+    },
+    {
+      "plantilla": "acierto",
+      "fase": "FASE 1 DE 4",
+      "cartas": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "pregunta": "¿Roja o negra?",
+      "opciones": [
+        "Roja",
+        "Negra"
+      ],
+      "colores_opciones": [
+        [
+          165,
+          32,
+          25
+        ],
+        [
+          17,
+          17,
+          17
+        ]
+      ],
+      "nota": "Elige ya. Sin trampas."
+    },
+    {
+      "plantilla": "acierto",
+      "fase": "FASE 2 DE 4",
+      "cartas": [
+        {
+          "n": 5,
+          "palo": "chapa"
+        },
+        null,
+        null,
+        null
+      ],
+      "resultado": "Ha salido el 5 de chapas: ROJA.",
+      "pregunta": "¿Mayor o menor que 5?",
+      "opciones": [
+        "Mayor",
+        "Menor"
+      ]
+    },
+    {
+      "plantilla": "acierto",
+      "fase": "FASE 3 DE 4",
+      "cartas": [
+        {
+          "n": 5,
+          "palo": "chapa"
+        },
+        {
+          "n": 9,
+          "palo": "botella"
+        },
+        null,
+        null
+      ],
+      "resultado": "Ha salido el 9: MAYOR.",
+      "pregunta": "¿Dentro o fuera?",
+      "opciones": [
+        "Dentro",
+        "Fuera"
+      ],
+      "nota": "¿La siguiente carta estará entre el 5 y el 9?"
+    },
+    {
+      "plantilla": "acierto",
+      "fase": "FASE 4 DE 4",
+      "cartas": [
+        {
+          "n": 5,
+          "palo": "chapa"
+        },
+        {
+          "n": 9,
+          "palo": "botella"
+        },
+        {
+          "n": 7,
+          "palo": "copa"
+        },
+        null
+      ],
+      "resultado": "Ha salido el 7: DENTRO.",
+      "pregunta": "¿De qué palo será?",
+      "opciones": [
+        "Botella",
+        "Copa",
+        "Chapa",
+        "Pajita"
+      ]
+    },
+    {
+      "plantilla": "acierto",
+      "fase": "RESULTADO",
+      "cartas": [
+        {
+          "n": 5,
+          "palo": "chapa"
+        },
+        {
+          "n": 9,
+          "palo": "botella"
+        },
+        {
+          "n": 7,
+          "palo": "copa"
+        },
+        {
+          "n": 3,
+          "palo": "pajita"
+        }
+      ],
+      "resultado": "Ha salido el 3 de pajitas.",
+      "pregunta": "¿Has acertado las 4?",
+      "nota": "Si sí, eres el último acierto.\nComenta en qué fase has caído."
+    },
+    {
+      "plantilla": "cta",
+      "titulo": "Ahora juégalo con tu grupo",
+      "subtitulo": "El Último Acierto, en LaPreviapp. ¿Te plantas o sigues?",
+      "emoji": ""
+    }
+  ]
+}

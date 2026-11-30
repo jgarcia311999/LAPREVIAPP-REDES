@@ -1,0 +1,46 @@
+{
+  "id": "actionwheel_06",
+  "juego": "actionwheel",
+  "descripcion": "Gira: lo que salga, sale 🎡 ¿Cuál te ha tocado?\n\n#previa #retos #lapreviapp #findesemana",
+  "slides": [
+    {
+      "plantilla": "portada",
+      "titulo": "Gira: lo que salga, sale",
+      "subtitulo": "4 ruletas. Desliza rápido y para sin mirar.",
+      "swipe": "Gira"
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA DE RETOS",
+      "categoria": "RETOS",
+      "numero": 34,
+      "texto": "Baila 20 segundos la primera canción que suene en tu móvil en aleatorio."
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA DE GUERRA",
+      "categoria": "GUERRA",
+      "numero": 16,
+      "texto": "Tú contra quien te ha enviado esto: el que tenga más fotos en la galería, invita."
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA PICANTE",
+      "categoria": "PICANTE",
+      "numero": 2,
+      "texto": "Escribe «¿qué haces esta noche?» a la tercera persona de tus chats."
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA DE BEBER",
+      "categoria": "BEBER",
+      "numero": 5,
+      "texto": "Brinda por la última persona que te dejó en visto."
+    },
+    {
+      "plantilla": "cta",
+      "titulo": "Gira la ruleta de verdad",
+      "subtitulo": "ActionWheel en LaPreviapp: 4 ruletas, cientos de retos. Lo que salga, sale."
+    }
+  ]
+}

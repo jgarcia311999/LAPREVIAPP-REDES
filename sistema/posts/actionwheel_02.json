@@ -1,0 +1,46 @@
+{
+  "id": "actionwheel_02",
+  "juego": "actionwheel",
+  "descripcion": "Donde caigas, eso haces esta noche 🎡 Desliza rápido y para sin mirar. ¿Cuál te ha tocado?\n\n#previa #retos #findesemana #lapreviapp",
+  "slides": [
+    {
+      "plantilla": "portada",
+      "titulo": "Donde caigas, eso haces esta noche",
+      "subtitulo": "4 ruletas. Desliza rápido y para sin mirar.",
+      "swipe": "Gira"
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA DE RETOS",
+      "categoria": "RETOS",
+      "numero": 21,
+      "texto": "Hazte un selfie con la peor cara que sepas poner y súbelo a tu historia."
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA DE GUERRA",
+      "categoria": "GUERRA",
+      "numero": 8,
+      "texto": "Reta a quien te pasó esto: quien aguante más sin mirar el móvil esta noche, gana."
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA PICANTE",
+      "categoria": "PICANTE",
+      "numero": 30,
+      "texto": "Confiesa en comentarios a quién stalkeaste por última vez. Sin nombres, solo pistas."
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA DE BEBER",
+      "categoria": "BEBER",
+      "numero": 13,
+      "texto": "Brinda por el último mensaje que dejaste en visto."
+    },
+    {
+      "plantilla": "cta",
+      "titulo": "Gira la ruleta de verdad",
+      "subtitulo": "ActionWheel en LaPreviapp: 4 ruletas, cientos de retos. Lo que salga, sale."
+    }
+  ]
+}

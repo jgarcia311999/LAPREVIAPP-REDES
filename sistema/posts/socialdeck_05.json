@@ -1,0 +1,42 @@
+{
+  "id": "socialdeck_05",
+  "juego": "socialdeck",
+  "descripcion": "¿Quién de tu grupo no se libra de esta? 👇 Etiqueta sin piedad\n\n#previa #juegosdefiesta #planconamigos #lapreviapp #findesemana",
+  "slides": [
+    {
+      "plantilla": "portada",
+      "titulo": "¿Quién de tu grupo no se libra de esta?",
+      "subtitulo": "Etiqueta a quien le tocaría cada una",
+      "swipe": "Desliza"
+    },
+    {
+      "plantilla": "carta",
+      "tipo": "VOTA A",
+      "texto": "¿Quién de tus amigos le escribe al ex a las 3 de la mañana?",
+      "pie": "Carta 1/4 · etiquétalo"
+    },
+    {
+      "plantilla": "carta",
+      "tipo": "QUIÉN ES MÁS PROBABLE",
+      "texto": "¿Quién de tu grupo perdería el móvil antes de la 1?",
+      "pie": "Carta 2/4"
+    },
+    {
+      "plantilla": "carta",
+      "tipo": "VOTA A",
+      "texto": "¿Quién de tus amigos se hace el ofendido para no pagar la ronda?",
+      "pie": "Carta 3/4 · etiquétalo"
+    },
+    {
+      "plantilla": "carta",
+      "tipo": "QUIÉN ES MÁS PROBABLE",
+      "texto": "¿Quién de tu grupo acabaría en una boda de desconocidos?",
+      "pie": "Carta 4/4"
+    },
+    {
+      "plantilla": "cta",
+      "titulo": "¿Quieres más cartas?",
+      "subtitulo": "Cientos más en SocialDeck. Pon los nombres y la app hace el resto."
+    }
+  ]
+}

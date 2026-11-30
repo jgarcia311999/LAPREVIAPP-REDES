@@ -1,0 +1,46 @@
+{
+  "id": "actionwheel_03",
+  "juego": "actionwheel",
+  "descripcion": "Para en un número: ese es tu reto 🎡 ¿Cuál te ha tocado?\n\n#previa #retos #lapreviapp #findesemana",
+  "slides": [
+    {
+      "plantilla": "portada",
+      "titulo": "Para en un número: ese es tu reto",
+      "subtitulo": "4 ruletas. Desliza rápido y para sin mirar.",
+      "swipe": "Gira"
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA DE RETOS",
+      "categoria": "RETOS",
+      "numero": 35,
+      "texto": "Haz 15 sentadillas mientras cantas tu canción favorita."
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA DE GUERRA",
+      "categoria": "GUERRA",
+      "numero": 19,
+      "texto": "Reta a quien te pasó esto: el que tenga menos batería ahora mismo, pierde."
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA PICANTE",
+      "categoria": "PICANTE",
+      "numero": 2,
+      "texto": "Lee en voz alta el último mensaje que le mandaste a alguien que te gusta."
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA DE BEBER",
+      "categoria": "BEBER",
+      "numero": 14,
+      "texto": "Brinda por la persona que más te ha ignorado este mes."
+    },
+    {
+      "plantilla": "cta",
+      "titulo": "Gira la ruleta de verdad",
+      "subtitulo": "ActionWheel en LaPreviapp: 4 ruletas, cientos de retos. Lo que salga, sale."
+    }
+  ]
+}

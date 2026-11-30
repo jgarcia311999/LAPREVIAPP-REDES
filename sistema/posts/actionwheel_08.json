@@ -1,0 +1,46 @@
+{
+  "id": "actionwheel_08",
+  "juego": "actionwheel",
+  "descripcion": "Desliza con los ojos cerrados 🎡 ¿Cuál te ha tocado?\n\n#previa #retos #lapreviapp #findesemana",
+  "slides": [
+    {
+      "plantilla": "portada",
+      "titulo": "Desliza con los ojos cerrados",
+      "subtitulo": "4 ruletas. Desliza rápido y para sin mirar.",
+      "swipe": "Gira"
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA DE RETOS",
+      "categoria": "RETOS",
+      "numero": 35,
+      "texto": "Llama a tu abuela (o a tu madre) solo para decirle que la quieres."
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA DE GUERRA",
+      "categoria": "GUERRA",
+      "numero": 5,
+      "texto": "Tú contra quien te ha enviado esto: quien pierda, pone la primera canción de la noche."
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA PICANTE",
+      "categoria": "PICANTE",
+      "numero": 26,
+      "texto": "Enseña la última foto que borraste… si te atreves."
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA DE BEBER",
+      "categoria": "BEBER",
+      "numero": 2,
+      "texto": "Brinda por los turrones que te vas a comer esta semana."
+    },
+    {
+      "plantilla": "cta",
+      "titulo": "Gira la ruleta de verdad",
+      "subtitulo": "ActionWheel en LaPreviapp: 4 ruletas, cientos de retos. Lo que salga, sale."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "socialdeck_03",
+  "juego": "socialdeck",
+  "descripcion": "Si te sale la 3, te toca contar algo 👀 Te leemos en comentarios\n\n#previa #juegosdefiesta #planconamigos #lapreviapp #findesemana",
+  "slides": [
+    {
+      "plantilla": "portada",
+      "titulo": "Si te sale la 3, te toca contar algo",
+      "subtitulo": "Desliza y no te saltes ninguna",
+      "swipe": "Desliza"
+    },
+    {
+      "plantilla": "carta",
+      "tipo": "PREGUNTA",
+      "texto": "¿Qué es lo más raro que has buscado en Google este mes?",
+      "pie": "Carta 1/4"
+    },
+    {
+      "plantilla": "carta",
+      "tipo": "VOTA A",
+      "texto": "¿Quién de tus amigos sería el primero en caer en una estafa por SMS?",
+      "pie": "Carta 2/4 · etiquétalo"
+    },
+    {
+      "plantilla": "carta",
+      "tipo": "CONFESIÓN",
+      "texto": "Cuenta en comentarios la mentira más tonta que has dicho para quedar bien.",
+      "pie": "Carta 3/4"
+    },
+    {
+      "plantilla": "carta",
+      "tipo": "CASTIGO",
+      "texto": "Pon tu última búsqueda de YouTube como nombre en tu perfil durante una hora.",
+      "pie": "Carta 4/4"
+    },
+    {
+      "plantilla": "cta",
+      "titulo": "¿Quieres más cartas?",
+      "subtitulo": "Cientos más en SocialDeck. Pon los nombres y la app hace el resto."
+    }
+  ]
+}

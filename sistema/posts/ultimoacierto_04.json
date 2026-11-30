@@ -1,0 +1,140 @@
+{
+  "id": "ultimoacierto_04",
+  "juego": "ultimoacierto",
+  "descripcion": "Partida #4 🃏 Decide ANTES de deslizar. ¿En qué fase has caído? Comenta 1, 2, 3, 4 o 🏆\n\n#previa #juegodecartas #reto #lapreviapp",
+  "slides": [
+    {
+      "plantilla": "portada",
+      "titulo": "Partida #4: ¿llegas a la 4ª carta?",
+      "subtitulo": "Decide antes de deslizar y comenta hasta dónde llegas.",
+      "swipe": "Empieza la partida"
+    },
+    {
+      "plantilla": "acierto",
+      "fase": "FASE 1 DE 4",
+      "cartas": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "pregunta": "¿Roja o negra?",
+      "opciones": [
+        "Roja",
+        "Negra"
+      ],
+      "colores_opciones": [
+        [
+          165,
+          32,
+          25
+        ],
+        [
+          17,
+          17,
+          17
+        ]
+      ],
+      "nota": "Elige ya. Sin trampas."
+    },
+    {
+      "plantilla": "acierto",
+      "fase": "FASE 2 DE 4",
+      "cartas": [
+        {
+          "n": 4,
+          "palo": "copa"
+        },
+        null,
+        null,
+        null
+      ],
+      "resultado": "Ha salido el 4 de copas: NEGRA.",
+      "pregunta": "¿Mayor o menor que 4?",
+      "opciones": [
+        "Mayor",
+        "Menor"
+      ]
+    },
+    {
+      "plantilla": "acierto",
+      "fase": "FASE 3 DE 4",
+      "cartas": [
+        {
+          "n": 4,
+          "palo": "copa"
+        },
+        {
+          "n": 1,
+          "palo": "botella"
+        },
+        null,
+        null
+      ],
+      "resultado": "Ha salido el 1: MENOR.",
+      "pregunta": "¿Dentro o fuera?",
+      "opciones": [
+        "Dentro",
+        "Fuera"
+      ],
+      "nota": "¿La siguiente carta estará entre el 1 y el 4?"
+    },
+    {
+      "plantilla": "acierto",
+      "fase": "FASE 4 DE 4",
+      "cartas": [
+        {
+          "n": 4,
+          "palo": "copa"
+        },
+        {
+          "n": 1,
+          "palo": "botella"
+        },
+        {
+          "n": 5,
+          "palo": "chapa"
+        },
+        null
+      ],
+      "resultado": "Ha salido el 5: FUERA.",
+      "pregunta": "¿De qué palo será?",
+      "opciones": [
+        "Botella",
+        "Copa",
+        "Chapa",
+        "Pajita"
+      ]
+    },
+    {
+      "plantilla": "acierto",
+      "fase": "RESULTADO",
+      "cartas": [
+        {
+          "n": 4,
+          "palo": "copa"
+        },
+        {
+          "n": 1,
+          "palo": "botella"
+        },
+        {
+          "n": 5,
+          "palo": "chapa"
+        },
+        {
+          "n": 11,
+          "palo": "botella"
+        }
+      ],
+      "resultado": "Ha salido el 11 de botellas.",
+      "pregunta": "¿Has acertado las 4?",
+      "nota": "Si sí, eres el último acierto.\nComenta en qué fase has caído."
+    },
+    {
+      "plantilla": "cta",
+      "titulo": "Ahora juégalo con tu grupo",
+      "subtitulo": "El Último Acierto, en LaPreviapp. ¿Te plantas o sigues?"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "minigames_04",
+  "juego": "minigames",
+  "descripcion": "Minijuego de la semana: Mímica 🎲 Guárdalo para la próxima previa.\n\n#previa #juegosdefiesta #planconamigos #lapreviapp",
+  "slides": [
+    {
+      "plantilla": "portada",
+      "titulo": "Minijuego de la semana",
+      "subtitulo": "Mímica. Guárdalo para el finde.",
+      "swipe": "Cómo se juega"
+    },
+    {
+      "plantilla": "reglas",
+      "etiqueta": "MINIJUEGO · 4+ JUGADORES",
+      "nombre": "Mímica",
+      "objetivo": "Haz que tu equipo adivine una película sin decir ni una palabra.",
+      "pasos": [
+        "Haced dos equipos y escribid títulos de películas en papelitos.",
+        "Por turnos, uno saca un papel y lo representa sin hablar.",
+        "Su equipo tiene 1 minuto para adivinarlo.",
+        "Gana el equipo que más acierte. Sonidos, prohibidos."
+      ],
+      "ejemplo": "Truco: los dedos dicen cuántas palabras tiene el título."
+    },
+    {
+      "plantilla": "cta",
+      "titulo": "+30 minijuegos",
+      "subtitulo": "De grupo y de cartas, todos explicados en LaPreviapp MiniGames. Tú juegas, la app te lo explica."
+    }
+  ]
+}

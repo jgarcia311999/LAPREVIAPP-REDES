@@ -1,0 +1,31 @@
+{
+  "id": "minigames_02",
+  "juego": "minigames",
+  "descripcion": "Minijuego de la semana: El infiltrado 🎲 Guárdalo para la próxima previa.\n\n#previa #juegosdefiesta #planconamigos #lapreviapp",
+  "slides": [
+    {
+      "plantilla": "portada",
+      "titulo": "Minijuego de la semana",
+      "subtitulo": "El infiltrado. Guárdalo para el finde.",
+      "swipe": "Cómo se juega"
+    },
+    {
+      "plantilla": "reglas",
+      "etiqueta": "MINIJUEGO · 4+ JUGADORES",
+      "nombre": "El infiltrado",
+      "objetivo": "Descubre quién finge conocer la palabra secreta.",
+      "pasos": [
+        "Todos reciben la misma palabra secreta menos uno: el infiltrado.",
+        "Por turnos, cada uno dice una palabra relacionada, sin dar la secreta.",
+        "El infiltrado improvisa para que no le pillen.",
+        "Votad quién creéis que es. Si le pilláis, ganáis; si no, gana él."
+      ],
+      "ejemplo": "Ejemplo: la palabra es «playa». Tú dices «toalla». El infiltrado dice… «frío»."
+    },
+    {
+      "plantilla": "cta",
+      "titulo": "+30 minijuegos",
+      "subtitulo": "De grupo y de cartas, todos explicados en LaPreviapp MiniGames. Tú juegas, la app te lo explica."
+    }
+  ]
+}

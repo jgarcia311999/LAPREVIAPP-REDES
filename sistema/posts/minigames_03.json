@@ -1,0 +1,31 @@
+{
+  "id": "minigames_03",
+  "juego": "minigames",
+  "descripcion": "Minijuego de la semana: Pueblo duerme 🎲 Guárdalo para la próxima previa.\n\n#previa #juegosdefiesta #planconamigos #lapreviapp",
+  "slides": [
+    {
+      "plantilla": "portada",
+      "titulo": "Minijuego de la semana",
+      "subtitulo": "Pueblo duerme. Guárdalo para el finde.",
+      "swipe": "Cómo se juega"
+    },
+    {
+      "plantilla": "reglas",
+      "etiqueta": "MINIJUEGO · 6+ JUGADORES",
+      "nombre": "Pueblo duerme",
+      "objetivo": "Descubre quién es el asesino antes de que acabe con todos.",
+      "pasos": [
+        "En secreto se elige a un asesino y a un detective.",
+        "El asesino «mata» guiñando el ojo a alguien sin que le vean.",
+        "Quien recibe el guiño cuenta hasta 5 y cae (con drama).",
+        "El detective tiene 3 intentos para acusar al asesino."
+      ],
+      "ejemplo": "Consejo: mirad a todo el mundo a los ojos. Es parte de la gracia."
+    },
+    {
+      "plantilla": "cta",
+      "titulo": "+30 minijuegos",
+      "subtitulo": "De grupo y de cartas, todos explicados en LaPreviapp MiniGames. Tú juegas, la app te lo explica."
+    }
+  ]
+}
