@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>LaPreviapp Carruseles</title>
+<meta name="theme-color" content="#6E88F9">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Carruseles">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" href="icon.png">
+<style>
+:root{
+  --bg:#f4f2ee;--card:#fff;--ink:#111;--muted:#666;--line:#111;--soft:#e9e6e0;
+  --sd:#6E88F9;--ua:#FFEF96;--aw:#F4B7D1;--mg:#7EDC9A;
+  --ok:#1f8a4c;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#141414;--card:#1e1e1e;--ink:#f2f2f2;--muted:#a3a3a3;--line:#f2f2f2;--soft:#2a2a2a;--ok:#4fc483;
+}}
+:root[data-theme="dark"]{--bg:#141414;--card:#1e1e1e;--ink:#f2f2f2;--muted:#a3a3a3;--line:#f2f2f2;--soft:#2a2a2a;--ok:#4fc483}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-size:16px}
+body{padding:env(safe-area-inset-top) 0 calc(24px + env(safe-area-inset-bottom))}
+button{font:inherit;color:inherit}
+.wrap{max-width:640px;margin:0 auto;padding:0 16px}
+header{display:flex;align-items:center;justify-content:space-between;padding:16px 0 8px}
+header h1{font-size:24px;font-weight:900;letter-spacing:-.5px;margin:0}
+header a{color:var(--muted);font-size:14px;text-decoration:none}
+.sub{color:var(--muted);font-size:14px;margin:0 0 16px}
+
+/* lista */
+.week{margin:22px 0 0}
+.week h2{font-size:15px;text-transform:uppercase;letter-spacing:.6px;color:var(--muted);margin:0 0 10px;font-weight:800}
+.day{display:flex;gap:12px;align-items:center;width:100%;text-align:left;background:var(--card);
+  border:2px solid var(--line);border-radius:18px;padding:10px;margin:0 0 10px;cursor:pointer}
+.day img{width:54px;height:96px;object-fit:cover;border-radius:10px;flex:none;background:var(--soft)}
+.day .t{flex:1;min-width:0}
+.day .d{font-weight:800;font-size:17px}
+.day .g{font-size:14px;color:var(--muted);margin-top:2px}
+.tag{display:inline-block;font-size:12px;font-weight:800;padding:3px 9px;border-radius:999px;border:2px solid #111;color:#111;margin-top:7px}
+.day.today{box-shadow:5px 5px 0 var(--line)}
+.badges{display:flex;gap:6px;flex-wrap:wrap}
+.done{font-size:12px;font-weight:700;color:var(--ok);margin-top:7px;padding:3px 0}
+.chev{font-size:22px;color:var(--muted);flex:none}
+
+/* detalle */
+.top{display:flex;align-items:center;gap:10px;padding:12px 0}
+.back{background:none;border:none;font-size:16px;font-weight:700;padding:8px 0;cursor:pointer}
+.top h1{font-size:20px;margin:0;font-weight:900;flex:1;text-align:right}
+.seg{display:grid;grid-template-columns:1fr 1fr;background:var(--soft);border-radius:14px;padding:4px;margin:4px 0 14px}
+.seg button{border:none;background:none;padding:11px 6px;border-radius:11px;font-weight:800;font-size:15px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--card);box-shadow:0 1px 3px #0003}
+.seg small{display:block;font-weight:500;color:var(--muted);font-size:12px}
+.gal{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -16px;padding:0 16px 8px;
+  -webkit-overflow-scrolling:touch;scrollbar-width:none}
+.gal::-webkit-scrollbar{display:none}
+.gal img{flex:none;scroll-snap-align:center;border-radius:14px;border:2px solid var(--line);background:var(--soft);
+  width:72%;height:auto;-webkit-touch-callout:default}
+.gal.ig img{width:82%}
+.hint{color:var(--muted);font-size:13px;text-align:center;margin:6px 0 14px}
+.big{display:block;width:100%;border:2px solid #111;border-radius:16px;padding:16px;font-size:18px;font-weight:900;
+  background:#111;color:#fff;cursor:pointer;margin:0 0 10px}
+.big[disabled]{opacity:.55}
+.big.alt{background:var(--card);color:var(--ink);border-color:var(--line)}
+.desc{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:14px;white-space:pre-wrap;
+  font-size:15px;line-height:1.45;margin:4px 0 10px;user-select:text;-webkit-user-select:text}
+.label{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.5px;color:var(--muted);margin:18px 0 6px}
+.checks{display:flex;gap:10px}
+.checks label{flex:1;display:flex;align-items:center;gap:8px;background:var(--card);border:2px solid var(--line);
+  border-radius:14px;padding:12px;font-weight:700;font-size:15px}
+.checks input{width:20px;height:20px;accent-color:var(--ok)}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translateX(-50%);
+  background:#111;color:#fff;padding:12px 18px;border-radius:999px;font-weight:700;font-size:15px;
+  opacity:0;transition:opacity .2s;pointer-events:none;max-width:90vw;text-align:center}
+.toast.on{opacity:1}
+.empty{color:var(--muted);padding:40px 0;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"><p class="empty">Cargando…</p></div>
+<div class="toast" id="toast"></div>
+<script>
+const GAME_COLOR = {'SocialDeck':'var(--sd)','El Ultimo Acierto':'var(--ua)','ActionWheel':'var(--aw)','MiniGames':'var(--mg)'};
+const app = document.getElementById('app');
+let DATA = null;
+let fmt = 'tt';            // 'tt' (9:16) | 'ig' (4:5)
+let prepared = {};         // cache de archivos listos para compartir
+
+const store = {
+  get(k){ try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } },
+  set(k,v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
+};
+try { fmt = localStorage.getItem('fmt') || 'tt'; } catch {}
+
+const enc = (p) => p.split('/').map(encodeURIComponent).join('/');
+const esc = (s) => s.replace(/[&<>"]/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const todayISO = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; };
+const key = (day) => day.folder;
+
+function toast(msg){
+  const t = document.getElementById('toast'); t.textContent = msg; t.classList.add('on');
+  clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove('on'), 2200);
+}
+
+async function load(){
+  const r = await fetch('data.json', {cache:'no-store'});
+  if (r.redirected || !r.ok) { location.reload(); return; }
+  DATA = await r.json();
+  route();
+}
+
+function allDays(){ return DATA.weeks.flatMap(w => w.days.map(d => ({...d, week:w}))); }
+
+function route(){
+  const h = decodeURIComponent(location.hash.slice(1));
+  const day = h && allDays().find(d => d.folder === h);
+  day ? renderDay(day) : renderList();
+  window.scrollTo(0, 0);
+}
+window.addEventListener('hashchange', route);
+
+/* ---------------- lista */
+function renderList(){
+  const today = todayISO();
+  const days = allDays();
+  const next = days.find(d => d.date >= today);
+  const weeks = DATA.weeks.filter(w => w.days.some(d => d.date >= addDays(today, -7)));
+  const old = DATA.weeks.filter(w => !weeks.includes(w));
+  let html = `<header><h1>Carruseles</h1><a href="/logout">Salir</a></header>
+    <p class="sub">Toca un día para guardar las fotos y copiar el texto.</p>`;
+  const card = (d) => {
+    const st = store.get('done:' + key(d)) || {};
+    const isToday = d.date === today;
+    const isNext = next && d.folder === next.folder;
+    return `<button class="day ${isNext ? 'today' : ''}" onclick="location.hash='${esc(encodeURIComponent(d.folder))}'">
+      <img loading="lazy" src="${enc(d.folder + '/' + d.images[0])}" alt="">
+      <div class="t"><div class="d">${esc(d.dayName)} ${d.ddmm} · ${esc(d.hour)}</div>
+        <div class="g">${esc(d.game)} · ${d.images.length} fotos</div>
+        <div class="badges">${isToday ? '<span class="tag" style="background:#FFEF96">HOY</span>' : isNext ? '<span class="tag" style="background:#FFEF96">SIGUIENTE</span>' : ''}
+          <span class="tag" style="background:${GAME_COLOR[d.game] || '#ddd'}">${esc(d.game)}</span></div>
+        ${st.tt || st.ig ? `<div class="done">✓ Subido ${[st.tt && 'TikTok', st.ig && 'Instagram'].filter(Boolean).join(' y ')}</div>` : ''}
+      </div><span class="chev">›</span></button>`;
+  };
+  for (const w of weeks) html += `<section class="week"><h2>${esc(w.label)}</h2>${w.days.map(card).join('')}</section>`;
+  if (old.length) html += `<details class="week"><summary class="label" style="cursor:pointer">Semanas anteriores (${old.length})</summary>
+    ${old.slice().reverse().map(w => `<section class="week"><h2>${esc(w.label)}</h2>${w.days.map(card).join('')}</section>`).join('')}</details>`;
+  if (!DATA.weeks.length) html += `<p class="empty">Aún no hay carruseles.</p>`;
+  app.innerHTML = `<div>${html}</div>`;
+}
+function addDays(iso, n){ const d = new Date(iso + 'T12:00:00'); d.setDate(d.getDate() + n); return d.toISOString().slice(0,10); }
+
+/* ---------------- detalle */
+function renderDay(day){
+  const st = store.get('done:' + key(day)) || {};
+  app.innerHTML = `
+    <div class="top"><button class="back" onclick="location.hash=''">‹ Volver</button>
+      <h1>${esc(day.dayName)} ${day.ddmm}</h1></div>
+    <div class="g" style="color:var(--muted);margin:-4px 0 10px">${esc(day.game)} · publicar a las ${esc(day.hour)}</div>
+    <div class="seg" role="group">
+      <button data-f="tt" aria-pressed="${fmt==='tt'}">TikTok<small>9:16 · original</small></button>
+      <button data-f="ig" aria-pressed="${fmt==='ig'}">Instagram<small>4:5 · sin recortes</small></button>
+    </div>
+    <div class="gal ${fmt}" id="gal"></div>
+    <p class="hint">Desliza para ver todas · mantén pulsada una foto para guardarla sola</p>
+    <button class="big" id="save" disabled>Preparando fotos…</button>
+    <div class="label">Texto de la publicación</div>
+    <div class="desc" id="desc">${esc(day.description || '(sin texto)')}</div>
+    <button class="big alt" id="copy">Copiar texto</button>
+    <div class="label">Ya lo he subido a</div>
+    <div class="checks">
+      <label><input type="checkbox" data-k="tt" ${st.tt ? 'checked' : ''}> TikTok</label>
+      <label><input type="checkbox" data-k="ig" ${st.ig ? 'checked' : ''}> Instagram</label>
+    </div>`;
+  app.querySelectorAll('.seg button').forEach(b => b.onclick = () => {
+    fmt = b.dataset.f; try { localStorage.setItem('fmt', fmt); } catch {}
+    app.querySelectorAll('.seg button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    prepare(day);
+  });
+  app.querySelectorAll('.checks input').forEach(c => c.onchange = () => {
+    const s = store.get('done:' + key(day)) || {}; s[c.dataset.k] = c.checked; store.set('done:' + key(day), s);
+  });
+  document.getElementById('copy').onclick = async () => {
+    try { await navigator.clipboard.writeText(day.description); toast('Texto copiado'); }
+    catch { selectText(document.getElementById('desc')); toast('Mantén pulsado y copia'); }
+  };
+  document.getElementById('save').onclick = () => save(day);
+  prepare(day);
+}
+function selectText(el){ const r = document.createRange(); r.selectNodeContents(el); const s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+
+/* Prepara los archivos al abrir el día, para que el botón comparta al instante
+   (iOS solo deja abrir el menú de compartir justo después del toque). */
+async function prepare(day){
+  const f = fmt, id = f + '|' + day.folder;
+  const gal = document.getElementById('gal'), btn = document.getElementById('save');
+  gal.className = 'gal ' + f;
+  btn.disabled = true; btn.textContent = 'Preparando fotos…';
+  if (!prepared[id]) {
+    prepared[id] = Promise.all(day.images.map(async (name) => {
+      const blob = await (await fetch(enc(day.folder + '/' + name))).blob();
+      const out = f === 'ig' ? await toInstagram(blob) : blob;
+      const fname = f === 'ig' ? name.replace(/\.png$/i, ' IG.png') : name;
+      return new File([out], fname, {type: 'image/png'});
+    }));
+  }
+  let files;
+  try { files = await prepared[id]; } catch (e) { delete prepared[id]; btn.textContent = 'Error al cargar · toca para reintentar'; btn.disabled = false; btn.onclick = () => prepare(day); return; }
+  if (fmt !== f || !document.body.contains(btn)) return;
+  gal.innerHTML = '';
+  for (const file of files) {
+    const img = new Image(); img.src = URL.createObjectURL(file); img.alt = file.name; gal.appendChild(img);
+  }
+  btn.disabled = false;
+  btn.textContent = `Guardar ${files.length} fotos para ${f === 'ig' ? 'Instagram' : 'TikTok'}`;
+  btn.onclick = () => save(day, files);
+}
+
+async function save(day, files){
+  if (!files) return;
+  if (navigator.canShare && navigator.canShare({files})) {
+    try { await navigator.share({files}); } catch (e) { if (e.name !== 'AbortError') toast('No se pudo compartir'); }
+    return;
+  }
+  // Sin menú de compartir (ordenador): descarga una a una
+  for (const file of files) {
+    const a = document.createElement('a'); a.href = URL.createObjectURL(file); a.download = file.name;
+    document.body.appendChild(a); a.click(); a.remove();
+    await new Promise(r => setTimeout(r, 350));
+  }
+  toast('Descargando ' + files.length + ' fotos');
+}
+
+/* 9:16 → 4:5 sin recortar: encoge la diapositiva y rellena los lados con el
+   mismo fondo de puntos que dibuja sistema/generar.py (filas cada 60 px,
+   columnas cada 60 px alternando inicio en 40/70, radio 3). */
+async function toInstagram(blob){
+  const bmp = await createImageBitmap(blob);
+  const W = 1080, H = 1350, k = H / bmp.height, w = Math.round(bmp.width * k), ox = (W - w) / 2;
+  const c = document.createElement('canvas'); c.width = W; c.height = H;
+  const g = c.getContext('2d');
+  const probe = document.createElement('canvas'); probe.width = probe.height = 1;
+  const pg = probe.getContext('2d'); pg.drawImage(bmp, 0, 0, 1, 1, 0, 0, 1, 1);
+  const [r, gg, b] = pg.getImageData(0, 0, 1, 1).data;
+  g.fillStyle = `rgb(${r},${gg},${b})`; g.fillRect(0, 0, W, H);
+  g.fillStyle = '#000';
+  for (let yy = 40; yy < bmp.height; yy += 60) {
+    const s = Math.floor(yy / 60) % 2 ? 40 : 70;
+    for (let xx = s - 60 * 5; xx < bmp.width + 60 * 5; xx += 60) {
+      g.beginPath(); g.arc(ox + xx * k, yy * k, 3 * k, 0, Math.PI * 2); g.fill();
+    }
+  }
+  g.imageSmoothingQuality = 'high';
+  g.drawImage(bmp, Math.round(ox), 0, w, H);
+  return await new Promise(res => c.toBlob(res, 'image/png'));
+}
+
+load().catch(() => { app.innerHTML = '<p class="empty">No se pudo cargar. Recarga la página.</p>'; });
+</script>
+</body>
+</html>
