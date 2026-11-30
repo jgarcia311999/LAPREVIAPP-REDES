@@ -41,9 +41,9 @@ Plantillas: portada, carta, ruleta, acierto, reglas, cta. Ver los JSON de `siste
 Repositorio GitHub `jgarcia311999/lapreviapp-redes` (siempre) y copia en iCloud Drive › LAPREVIAPP REDES (cuando el Mac está encendido).
 Estructura (igual en ambos sitios):
 ```
-semanas/AAAA-MM-DD · Semana del Lunes DD-MM/N Día DD-MM · Juego · Hora/Día DD-MM - 01.png … descripcion.txt id.txt
+semanas/AAAA-MM-DD - Semana del Lunes DD-MM/N Dia DD-MM - Juego - Hora/Dia DD-MM - 01.png … descripcion.txt id.txt
 ```
 En iCloud las carpetas de semana van directamente en la raíz de LAPREVIAPP REDES.
-La carpeta de semana empieza por la fecha del lunes en formato AAAA-MM-DD (p. ej. «2026-12-07 · Semana del Lunes 07-12») para que se ordenen bien en GitHub, iCloud y Finder, también al cambiar de año.
-N = 1 lunes … 6 sábado. Cada imagen se llama con el día y su posición en el carrusel: «Lunes 30-11 - 01.png», «Lunes 30-11 - 02.png»… El domingo es Reciclaje: no lleva carpeta.
-El nombre usa "-" en la fecha porque "/" no se permite en nombres de carpeta.
+La carpeta de semana empieza por la fecha del lunes en formato AAAA-MM-DD (p. ej. «2026-12-07 - Semana del Lunes 07-12») para que se ordenen bien en GitHub, iCloud y Finder, también al cambiar de año.
+N = 1 lunes … 6 sábado. Cada imagen se llama con el día y su posición en el carrusel: «Lunes 30-11 - 01.png», «Miercoles 02-12 - 01.png»… El domingo es Reciclaje: no lleva carpeta.
+Nombres de carpetas y archivos SOLO con caracteres ASCII: sin tildes ni «·» ni «ñ» (Miercoles, Sabado, El Ultimo Acierto), porque la app móvil de GitHub no abre rutas con caracteres especiales. Separador « - ». La fecha usa «-» porque «/» no se permite en nombres de carpeta.
