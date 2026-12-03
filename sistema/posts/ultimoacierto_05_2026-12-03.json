@@ -1,0 +1,141 @@
+{
+  "id": "ultimoacierto_05_2026-12-03",
+  "juego": "ultimoacierto",
+  "descripcion": "La primera parece fácil. A ver qué dices cuando llegues a la cuarta. 🃏\n\nElige antes de deslizar y comenta cuántas acertaste seguidas. Sin spoilers 👀\n\nDescarga LaPreviapp en la App Store (iPhone) o juega en lapreviapp.com.\n\n#LaPreviapp #Fiesta #Amigos #FYP #JuegosDeCartas",
+  "slides": [
+    {
+      "plantilla": "portada",
+      "titulo": "4 cartas. Un fallo y fuera.",
+      "subtitulo": "Elige antes de deslizar. ¿Hasta dónde aguantas?",
+      "swipe": "Tira la primera"
+    },
+    {
+      "plantilla": "acierto",
+      "fase": "FASE 1 DE 4",
+      "cartas": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "pregunta": "¿Roja o negra?",
+      "opciones": [
+        "Roja",
+        "Negra"
+      ],
+      "colores_opciones": [
+        [
+          165,
+          32,
+          25
+        ],
+        [
+          17,
+          17,
+          17
+        ]
+      ],
+      "nota": "Quédate con un color. No vale cambiarlo después."
+    },
+    {
+      "plantilla": "acierto",
+      "fase": "FASE 2 DE 4",
+      "cartas": [
+        {
+          "n": 3,
+          "palo": "botella"
+        },
+        null,
+        null,
+        null
+      ],
+      "resultado": "Un 3 de botellas. Era NEGRA.",
+      "pregunta": "¿Mayor o menor que 3?",
+      "opciones": [
+        "Mayor",
+        "Menor"
+      ]
+    },
+    {
+      "plantilla": "acierto",
+      "fase": "FASE 3 DE 4",
+      "cartas": [
+        {
+          "n": 3,
+          "palo": "botella"
+        },
+        {
+          "n": 12,
+          "palo": "copa"
+        },
+        null,
+        null
+      ],
+      "resultado": "Un 12. Era MAYOR.",
+      "pregunta": "¿Dentro o fuera?",
+      "opciones": [
+        "Dentro",
+        "Fuera"
+      ],
+      "nota": "¿La siguiente cae entre el 3 y el 12?"
+    },
+    {
+      "plantilla": "acierto",
+      "fase": "FASE 4 DE 4",
+      "cartas": [
+        {
+          "n": 3,
+          "palo": "botella"
+        },
+        {
+          "n": 12,
+          "palo": "copa"
+        },
+        {
+          "n": 5,
+          "palo": "pajita"
+        },
+        null
+      ],
+      "resultado": "Un 5. Estaba DENTRO.",
+      "pregunta": "Una última: ¿qué palo sale?",
+      "opciones": [
+        "Botella",
+        "Copa",
+        "Chapa",
+        "Pajita"
+      ]
+    },
+    {
+      "plantilla": "acierto",
+      "fase": "RESULTADO",
+      "cartas": [
+        {
+          "n": 3,
+          "palo": "botella"
+        },
+        {
+          "n": 12,
+          "palo": "copa"
+        },
+        {
+          "n": 5,
+          "palo": "pajita"
+        },
+        {
+          "n": 8,
+          "palo": "chapa"
+        }
+      ],
+      "resultado": "Un 8 de chapas. Era CHAPA.",
+      "pregunta": "¿Dónde se rompió tu racha?",
+      "nota": "Comenta cuántas acertaste seguidas. Si hiciste 4, pásaselo a alguien."
+    },
+    {
+      "plantilla": "cta",
+      "titulo": "¿Te has quedado a una?",
+      "subtitulo": "Juega otra mano en El Último Acierto, dentro de LaPreviapp.",
+      "donde": "iOS · lapreviapp.com"
+    }
+  ]
+}
