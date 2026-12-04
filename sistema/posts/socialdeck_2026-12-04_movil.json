@@ -1,0 +1,76 @@
+{
+  "id": "socialdeck_2026-12-04_movil",
+  "juego": "socialdeck",
+  "descripcion": "Hay un apodo en tu móvil que necesita tres temporadas para explicarse. 👀\n\nDeja solo el apodo, sin nombres ni contexto. Y mándale la de los dos mensajes a quien ya sabes.\n\nJuega a SocialDeck en LaPreviapp: descárgala en la App Store (iPhone) o juega en lapreviapp.com.\n\n#LaPreviapp #SocialDeck #JuegosDeFiesta #Amigos #FYP",
+  "slides": [
+    {
+      "tipo": "SACA UNA CARTA",
+      "lineas": [
+        "Tu móvil",
+        "te delata."
+      ],
+      "sub": [
+        "4 cartas. Sin enseñar el chat."
+      ],
+      "cta": "Saca la primera",
+      "n": 104,
+      "style": "title"
+    },
+    {
+      "tipo": "PREGUNTA",
+      "lineas": [
+        "¿Qué apodo de tus",
+        "contactos no puedes",
+        "explicar sin contar",
+        "el chisme?"
+      ],
+      "cta": "Deja solo el apodo",
+      "n": 75
+    },
+    {
+      "tipo": "VOTA A",
+      "lineas": [
+        "¿Quién de tus amigos",
+        "manda indirectas",
+        "a las que solo",
+        "les falta el DNI?"
+      ],
+      "cta": "Vota con iniciales",
+      "n": 71
+    },
+    {
+      "tipo": "CASTIGO",
+      "lineas": [
+        "Escribe «No fui",
+        "porque…» y deja",
+        "que el predictivo",
+        "acabe la excusa."
+      ],
+      "cta": "Deja la excusa",
+      "n": 81
+    },
+    {
+      "tipo": "QUIÉN ES MÁS PROBABLE",
+      "lineas": [
+        "¿Quién se enamora",
+        "con dos mensajes",
+        "y un sticker?"
+      ],
+      "cta": "Mándasela",
+      "n": 82
+    },
+    {
+      "tipo": "FIN DE RONDA",
+      "lineas": [
+        "¿Otra carta?"
+      ],
+      "sub": [
+        "SocialDeck en LaPreviapp.",
+        "App Store · lapreviapp.com"
+      ],
+      "cta": "Sigue jugando",
+      "n": 76,
+      "style": "title"
+    }
+  ]
+}
