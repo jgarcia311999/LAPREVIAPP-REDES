@@ -1,0 +1,47 @@
+{
+  "id": "actionwheel_2026-12-05",
+  "juego": "actionwheel",
+  "descripcion": "Cuatro ruletas. La que te toque, la haces. 🎡\n\nDesliza sin mirar, para en un número y comenta cuál te ha salido.\n\nDescarga LaPreviapp en la App Store (iPhone) o juega en lapreviapp.com.\n\n#LaPreviapp #ActionWheel #Fiesta #Amigos #FYP",
+  "slides": [
+    {
+      "plantilla": "portada",
+      "titulo": "No elijas tu reto",
+      "subtitulo": "4 ruletas. Desliza sin mirar y quédate con la que salga.",
+      "swipe": "Gira"
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA DE RETOS",
+      "categoria": "RETOS",
+      "numero": 21,
+      "texto": "Hazte un selfie como si te acabaran de pillar mintiendo."
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA DE GUERRA",
+      "categoria": "GUERRA",
+      "numero": 8,
+      "texto": "Cronométrate: tienes 10 segundos para encontrar 3 cosas rosas a tu alrededor."
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA PICANTE",
+      "categoria": "PICANTE",
+      "numero": 30,
+      "texto": "Sin dar nombres: ¿qué mensaje borraste antes de darle a enviar?"
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA DE BEBER",
+      "categoria": "BEBER",
+      "numero": 13,
+      "texto": "Brinda por ese «ya voy» que escribiste sin haberte levantado."
+    },
+    {
+      "plantilla": "cta",
+      "titulo": "Gira la ruleta de verdad",
+      "subtitulo": "Juega a ActionWheel en LaPreviapp.",
+      "donde": "App Store · lapreviapp.com"
+    }
+  ]
+}
