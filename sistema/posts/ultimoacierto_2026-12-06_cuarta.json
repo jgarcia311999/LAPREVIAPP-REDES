@@ -1,0 +1,141 @@
+{
+  "id": "ultimoacierto_2026-12-06_cuarta",
+  "juego": "ultimoacierto",
+  "descripcion": "Si llegas a la cuarta, no te vengas arriba todavía. 🃏\n\nElige antes de deslizar. Cuando acabes, comenta tu racha del 0 al 4, sin contar qué carta salió.\n\nDescarga LaPreviapp en la App Store (iPhone) o juega en lapreviapp.com.\n\n#LaPreviapp #JuegosDeCartas #Fiesta #Amigos #FYP",
+  "slides": [
+    {
+      "plantilla": "portada",
+      "titulo": "La cuarta no perdona.",
+      "subtitulo": "Cuatro cartas. Decide antes de deslizar.",
+      "swipe": "Empieza la mano"
+    },
+    {
+      "plantilla": "acierto",
+      "fase": "FASE 1 DE 4",
+      "cartas": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "pregunta": "¿Roja o negra?",
+      "opciones": [
+        "Roja",
+        "Negra"
+      ],
+      "colores_opciones": [
+        [
+          165,
+          32,
+          25
+        ],
+        [
+          17,
+          17,
+          17
+        ]
+      ],
+      "nota": "Elige un color antes de deslizar."
+    },
+    {
+      "plantilla": "acierto",
+      "fase": "FASE 2 DE 4",
+      "cartas": [
+        {
+          "n": 10,
+          "palo": "pajita"
+        },
+        null,
+        null,
+        null
+      ],
+      "resultado": "Sale un 10 de pajitas. Era ROJA.",
+      "pregunta": "¿Mayor o menor que 10?",
+      "opciones": [
+        "Mayor",
+        "Menor"
+      ]
+    },
+    {
+      "plantilla": "acierto",
+      "fase": "FASE 3 DE 4",
+      "cartas": [
+        {
+          "n": 10,
+          "palo": "pajita"
+        },
+        {
+          "n": 3,
+          "palo": "chapa"
+        },
+        null,
+        null
+      ],
+      "resultado": "Sale un 3. Era MENOR.",
+      "pregunta": "¿Dentro o fuera?",
+      "opciones": [
+        "Dentro",
+        "Fuera"
+      ],
+      "nota": "¿La siguiente cae entre el 3 y el 10?"
+    },
+    {
+      "plantilla": "acierto",
+      "fase": "FASE 4 DE 4",
+      "cartas": [
+        {
+          "n": 10,
+          "palo": "pajita"
+        },
+        {
+          "n": 3,
+          "palo": "chapa"
+        },
+        {
+          "n": 12,
+          "palo": "copa"
+        },
+        null
+      ],
+      "resultado": "Sale un 12. Estaba FUERA.",
+      "pregunta": "¿Qué palo sale?",
+      "opciones": [
+        "Botella",
+        "Copa",
+        "Chapa",
+        "Pajita"
+      ]
+    },
+    {
+      "plantilla": "acierto",
+      "fase": "RESULTADO",
+      "cartas": [
+        {
+          "n": 10,
+          "palo": "pajita"
+        },
+        {
+          "n": 3,
+          "palo": "chapa"
+        },
+        {
+          "n": 12,
+          "palo": "copa"
+        },
+        {
+          "n": 7,
+          "palo": "pajita"
+        }
+      ],
+      "resultado": "Sale un 7 de pajitas. Era PAJITA.",
+      "pregunta": "¿En qué carta caíste?",
+      "nota": "Comenta cuántas acertaste seguidas. Si hiciste 4, reta a quien te lo mandó."
+    },
+    {
+      "plantilla": "cta",
+      "titulo": "¿Otra mano?",
+      "subtitulo": "Juega a El Último Acierto en LaPreviapp.",
+      "donde": "App Store (iPhone) · lapreviapp.com"
+    }
+  ]
+}
