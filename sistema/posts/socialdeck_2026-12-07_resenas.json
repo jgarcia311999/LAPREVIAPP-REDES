@@ -1,0 +1,78 @@
+{
+  "id": "socialdeck_2026-12-07_regular",
+  "juego": "socialdeck",
+  "descripcion": "Si tu lunes tuviera reseñas, ¿cuántas estrellas se llevaría? La carta 3 te deja desahogarte. ⭐\n\nJuega a SocialDeck en iPhone: descarga LaPreviapp en la App Store o juega en lapreviapp.com.\n\n#LaPreviapp #SocialDeck #Fiesta #Amigos #FYP",
+  "donde": "App Store (iPhone) · lapreviapp.com",
+  "slides": [
+    {
+      "tipo": "SACA UNA CARTA",
+      "lineas": [
+        "Esto acaba",
+        "regular."
+      ],
+      "sub": [
+        "4 cartas. La del lunes va con ganas."
+      ],
+      "cta": "Saca la primera",
+      "n": 104,
+      "style": "title"
+    },
+    {
+      "tipo": "PREGUNTA",
+      "lineas": [
+        "¿Qué cosa de adulto",
+        "finges saber hacer",
+        "y todavía buscas",
+        "en Google?"
+      ],
+      "cta": "Confiesa la tuya",
+      "n": 75
+    },
+    {
+      "tipo": "VOTA A",
+      "lineas": [
+        "¿Quién de tus amigos",
+        "reservaría un vuelo",
+        "sin mirar el mes?"
+      ],
+      "cta": "Vota con iniciales",
+      "n": 75
+    },
+    {
+      "tipo": "CASTIGO",
+      "lineas": [
+        "Abre Notas.",
+        "Escribe una reseña",
+        "de una estrella",
+        "de tu lunes."
+      ],
+      "cta": "Suelta tu reseña",
+      "n": 81
+    },
+    {
+      "tipo": "QUIÉN ES MÁS PROBABLE",
+      "lineas": [
+        "¿Quién diría",
+        "«yo me oriento»",
+        "y acabaría",
+        "en otra ciudad?"
+      ],
+      "cta": "Mándasela",
+      "n": 82
+    },
+    {
+      "tipo": "FIN DE RONDA",
+      "lineas": [
+        "¿Otra carta?"
+      ],
+      "sub": [
+        "SocialDeck en LaPreviapp.",
+        "App Store (iPhone)",
+        "lapreviapp.com"
+      ],
+      "cta": "Sigue jugando",
+      "n": 76,
+      "style": "title"
+    }
+  ]
+}
