@@ -1,0 +1,88 @@
+{
+  "id": "minigames_2026-12-08_infiltrado",
+  "juego": "minigames",
+  "adaptado_de": "minigames_02",
+  "donde": "App Store (iPhone) · lapreviapp.com",
+  "descripcion": "Una de las cuatro iba de farol. ¿La has pillado antes de deslizar? Di solo el número. 👀\n\nDescarga LaPreviapp en la App Store (iPhone) o juega en lapreviapp.com.\n\n#LaPreviapp #MiniGames #Fiesta #Amigos #FYP",
+  "slides": [
+    {
+      "plantilla": "portada",
+      "title": [
+        "MINIJUEGO",
+        "DE LA SEMANA"
+      ],
+      "game": "El infiltrado",
+      "sub": [
+        "Una de estas pistas va de farol."
+      ]
+    },
+    {
+      "plantilla": "reglas",
+      "title": [
+        "DETECTA",
+        "EL FAROL"
+      ],
+      "sub": [
+        "Tres pistas encajan con",
+        "la palabra secreta.",
+        "Una no encaja."
+      ],
+      "foot": "Encuentra la que no encaja."
+    },
+    {
+      "plantilla": "reglas",
+      "title": [
+        "LAS PRIMERAS",
+        "DOS PISTAS"
+      ],
+      "clues": [
+        "Andén",
+        "Transbordo"
+      ],
+      "offset": 1,
+      "foot": "¿En qué palabra estás pensando?"
+    },
+    {
+      "plantilla": "reglas",
+      "title": [
+        "YA TIENES",
+        "LAS CUATRO"
+      ],
+      "clues": [
+        "Andén",
+        "Transbordo",
+        "Línea",
+        "Arcén"
+      ],
+      "offset": 1,
+      "foot": "Elige el número antes de deslizar."
+    },
+    {
+      "plantilla": "reglas",
+      "title": [
+        "EL INFILTRADO",
+        "ERA EL 4"
+      ],
+      "clues": [
+        "Arcén"
+      ],
+      "offset": 4,
+      "sub": [
+        "La palabra secreta era METRO.",
+        "Un arcén es de carretera."
+      ],
+      "foot": "¿Lo has pillado? Di solo el número."
+    },
+    {
+      "plantilla": "cta",
+      "title": [
+        "+30",
+        "MINIJUEGOS"
+      ],
+      "sub": [
+        "Descubre los 31 en LaPreviapp.",
+        "App Store (iPhone) · lapreviapp.com"
+      ]
+    }
+  ]
+}
