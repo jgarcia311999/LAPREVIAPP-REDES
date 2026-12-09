@@ -1,0 +1,47 @@
+{
+  "id": "actionwheel_2026-12-09",
+  "juego": "actionwheel",
+  "descripcion": "Desliza sin mirar: el número en el que pares decide tu reto. ¿Qué te ha salido? 🎡\n\nDescarga LaPreviapp en la App Store (iPhone) o juega en lapreviapp.com.\n\n#LaPreviapp #ActionWheel #Fiesta #Amigos #FYP",
+  "slides": [
+    {
+      "plantilla": "portada",
+      "titulo": "Para sin mirar",
+      "subtitulo": "4 ruletas. La que salga decide tu reto.",
+      "swipe": "Gira"
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA DE RETOS",
+      "categoria": "RETOS",
+      "numero": 35,
+      "texto": "Canta el estribillo que más se te pega como si fuera una nana."
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA DE GUERRA",
+      "categoria": "GUERRA",
+      "numero": 19,
+      "texto": "Mira tu batería. Si tienes un 50 % o más, me ganas. Si no, gano yo."
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA PICANTE",
+      "categoria": "PICANTE",
+      "numero": 2,
+      "texto": "Resume en tres palabras tu peor intento de ligar. Sin nombres."
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA DE BEBER",
+      "categoria": "BEBER",
+      "numero": 14,
+      "texto": "Brinda por la excusa más absurda que te ha librado de un plan."
+    },
+    {
+      "plantilla": "cta",
+      "titulo": "Gira la ruleta de verdad",
+      "subtitulo": "Juega a ActionWheel en LaPreviapp.",
+      "donde": "App Store (iPhone) · lapreviapp.com"
+    }
+  ]
+}
