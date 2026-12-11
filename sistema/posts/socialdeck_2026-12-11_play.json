@@ -1,0 +1,81 @@
+{
+  "id": "socialdeck_2026-12-11_play",
+  "juego": "socialdeck",
+  "descripcion": "Hay canciones que saltas en público y cantas enteras a solas. 🫣 ¿Cuál es la tuya? Deja solo el título.\n\nDescarga LaPreviapp en la App Store (iPhone) o juega en lapreviapp.com.\n\n#LaPreviapp #SocialDeck #Fiesta #Amigos #FYP",
+  "donde": "App Store (iPhone) · lapreviapp.com",
+  "slides": [
+    {
+      "tipo": "SACA UNA CARTA",
+      "lineas": [
+        "No hagas",
+        "play en público."
+      ],
+      "sub": [
+        "Piensa en una canción que te sabes de memoria."
+      ],
+      "cta": "Saca la primera",
+      "n": 91,
+      "style": "title"
+    },
+    {
+      "tipo": "PREGUNTA",
+      "lineas": [
+        "¿Qué canción",
+        "saltas si hay gente",
+        "pero cantas entera",
+        "cuando estás a solas?"
+      ],
+      "cta": "Confiesa el título",
+      "n": 81
+    },
+    {
+      "tipo": "VOTA A",
+      "lineas": [
+        "¿A quién le dejarías",
+        "poner la primera canción",
+        "pero le quitarías",
+        "el mando a la segunda?"
+      ],
+      "cta": "Mándasela",
+      "n": 78
+    },
+    {
+      "tipo": "CASTIGO",
+      "lineas": [
+        "Canta el estribillo",
+        "como si fuera",
+        "el himno nacional."
+      ],
+      "sub": [
+        "Sin reírte."
+      ],
+      "cta": "Atrévete",
+      "n": 82
+    },
+    {
+      "tipo": "QUIÉN ES MÁS PROBABLE",
+      "lineas": [
+        "¿Quién diría",
+        "«en cinco minutos salgo»",
+        "y se quedaría dormido",
+        "con un zapato puesto?"
+      ],
+      "cta": "Pásasela",
+      "n": 78
+    },
+    {
+      "tipo": "FIN DE RONDA",
+      "lineas": [
+        "¿Otra carta?"
+      ],
+      "sub": [
+        "SocialDeck en LaPreviapp.",
+        "App Store (iPhone)",
+        "lapreviapp.com"
+      ],
+      "cta": "Sigue jugando",
+      "n": 76,
+      "style": "title"
+    }
+  ]
+}
