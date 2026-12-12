@@ -1,0 +1,47 @@
+{
+  "id": "actionwheel_2026-12-12",
+  "juego": "actionwheel",
+  "descripcion": "Desliza rápido y quédate con la primera ruleta en la que pares. Sin segunda tirada. 🎡 ¿Qué número te ha tocado?\n\nDescarga LaPreviapp en la App Store (iPhone) o juega en lapreviapp.com.\n\n#LaPreviapp #ActionWheel #Fiesta #Amigos #FYP",
+  "slides": [
+    {
+      "plantilla": "portada",
+      "titulo": "No vale volver atrás",
+      "subtitulo": "Desliza rápido, para sin mirar y haz solo el reto que te toque.",
+      "swipe": "Gira"
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA DE RETOS",
+      "categoria": "RETOS",
+      "numero": 17,
+      "texto": "Da la noticia de que te has quedado sin Wi-Fi como si abrieras el telediario."
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA DE GUERRA",
+      "categoria": "GUERRA",
+      "numero": 4,
+      "texto": "Di cuatro excusas para llegar tarde en 10 segundos. Si no te salen, gana la ruleta."
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA PICANTE",
+      "categoria": "PICANTE",
+      "numero": 26,
+      "texto": "¿Qué dices que es una red flag, pero tú también haces?"
+    },
+    {
+      "plantilla": "ruleta",
+      "tirada": "RULETA DE BEBER",
+      "categoria": "BEBER",
+      "numero": 25,
+      "texto": "Brinda por esa compra que defendiste a muerte y nunca usaste."
+    },
+    {
+      "plantilla": "cta",
+      "titulo": "Gira la ruleta de verdad",
+      "subtitulo": "Juega a ActionWheel en LaPreviapp.",
+      "donde": "App Store (iPhone) · lapreviapp.com"
+    }
+  ]
+}
