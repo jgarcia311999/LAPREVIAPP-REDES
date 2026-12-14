@@ -1,0 +1,141 @@
+{
+  "id": "ultimoacierto_2026-12-14_cuatro",
+  "juego": "ultimoacierto",
+  "descripcion": "Mira la primera carta: ¿roja o negra? 🃏 Elige antes de deslizar y comenta cuántas has acertado de las cuatro. Sin chivar la última.\n\nDescarga LaPreviapp en la App Store (iPhone) o juega en lapreviapp.com.\n\n#LaPreviapp #ElUltimoAcierto #Fiesta #Amigos #FYP",
+  "slides": [
+    {
+      "plantilla": "portada",
+      "titulo": "¿Acertarías las cuatro?",
+      "subtitulo": "¿Roja o negra?",
+      "swipe": "Elige y desliza"
+    },
+    {
+      "plantilla": "acierto",
+      "fase": "FASE 1 DE 4",
+      "cartas": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "pregunta": "¿Roja o negra?",
+      "opciones": [
+        "Roja",
+        "Negra"
+      ],
+      "colores_opciones": [
+        [
+          165,
+          32,
+          25
+        ],
+        [
+          17,
+          17,
+          17
+        ]
+      ],
+      "nota": "Elige ya. Sin trampas."
+    },
+    {
+      "plantilla": "acierto",
+      "fase": "FASE 2 DE 4",
+      "cartas": [
+        {
+          "n": 5,
+          "palo": "copa"
+        },
+        null,
+        null,
+        null
+      ],
+      "resultado": "Sale un 5 de copas. Era NEGRA.",
+      "pregunta": "¿Mayor o menor que 5?",
+      "opciones": [
+        "Mayor",
+        "Menor"
+      ]
+    },
+    {
+      "plantilla": "acierto",
+      "fase": "FASE 3 DE 4",
+      "cartas": [
+        {
+          "n": 5,
+          "palo": "copa"
+        },
+        {
+          "n": 2,
+          "palo": "botella"
+        },
+        null,
+        null
+      ],
+      "resultado": "Sale un 2. Era MENOR.",
+      "pregunta": "¿Dentro o fuera?",
+      "opciones": [
+        "Dentro",
+        "Fuera"
+      ],
+      "nota": "¿La siguiente carta estará entre el 2 y el 5?"
+    },
+    {
+      "plantilla": "acierto",
+      "fase": "FASE 4 DE 4",
+      "cartas": [
+        {
+          "n": 5,
+          "palo": "copa"
+        },
+        {
+          "n": 2,
+          "palo": "botella"
+        },
+        {
+          "n": 7,
+          "palo": "copa"
+        },
+        null
+      ],
+      "resultado": "Sale un 7. Estaba FUERA.",
+      "pregunta": "¿Qué palo sale?",
+      "opciones": [
+        "Botella",
+        "Copa",
+        "Chapa",
+        "Pajita"
+      ]
+    },
+    {
+      "plantilla": "acierto",
+      "fase": "RESULTADO",
+      "cartas": [
+        {
+          "n": 5,
+          "palo": "copa"
+        },
+        {
+          "n": 2,
+          "palo": "botella"
+        },
+        {
+          "n": 7,
+          "palo": "copa"
+        },
+        {
+          "n": 8,
+          "palo": "chapa"
+        }
+      ],
+      "resultado": "Sale un 8. Era CHAPA.",
+      "pregunta": "¿Cuántas has acertado?",
+      "nota": "Cuenta del 0 al 4, sin destripar la mano."
+    },
+    {
+      "plantilla": "cta",
+      "titulo": "¿Otra mano?",
+      "subtitulo": "Juega otra mano en LaPreviapp.",
+      "donde": "App Store (iPhone) · lapreviapp.com"
+    }
+  ]
+}
