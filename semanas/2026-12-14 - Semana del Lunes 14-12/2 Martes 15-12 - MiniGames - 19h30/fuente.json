@@ -1,0 +1,108 @@
+{
+  "id": "minigames_2026-12-15_caja_ar",
+  "juego": "minigames",
+  "donde": "App Store (iPhone) · lapreviapp.com",
+  "descripcion": "En mi caja entra un caracol, pero un perro no. 📦 No es por el tamaño. Desliza y elige qué entra antes de ver la regla. ¿La has pillado? Comenta otra palabra que entraría, sin decir la solución.\n\nDescarga LaPreviapp en la App Store (iPhone) o juega en lapreviapp.com.\n\n#LaPreviapp #MiniGames #Fiesta #Amigos #FYP",
+  "slides": [
+    {
+      "title": [
+        "Minijuego",
+        "de la semana"
+      ],
+      "subtitle": [
+        "¿Qué hay en mi caja?"
+      ],
+      "cta": "Busca la regla"
+    },
+    {
+      "title": [
+        "Otra pista"
+      ],
+      "rows": [
+        [
+          "Sartén",
+          "Entra"
+        ],
+        [
+          "Plato",
+          "No entra"
+        ]
+      ],
+      "sub": [
+        "El tamaño no importa.",
+        "La caja tiene una regla secreta."
+      ],
+      "cta": "Busca la diferencia"
+    },
+    {
+      "title": [
+        "Compara las pistas"
+      ],
+      "rows": [
+        [
+          "Caracol",
+          "Entra"
+        ],
+        [
+          "Sartén",
+          "Entra"
+        ]
+      ],
+      "sub": [
+        "Estas dos sí entran.",
+        "¿Qué tienen en común sus nombres?"
+      ],
+      "cta": "Piensa la regla"
+    },
+    {
+      "title": [
+        "¿Cuál entra?"
+      ],
+      "rows": [
+        [
+          "Mariposa",
+          "¿Entra?"
+        ],
+        [
+          "Botella",
+          "¿Entra?"
+        ]
+      ],
+      "sub": [
+        "Elige una antes de deslizar."
+      ],
+      "cta": "Ver la solución"
+    },
+    {
+      "title": [
+        "La solución"
+      ],
+      "rows": [
+        [
+          "Mariposa",
+          "Entra"
+        ],
+        [
+          "Botella",
+          "No entra"
+        ]
+      ],
+      "sub": [
+        "Solo entran palabras con AR seguido:",
+        "cARacol, sARtén y mARiposa."
+      ],
+      "cta": "Di otra sin dar la regla"
+    },
+    {
+      "title": [
+        "+30",
+        "minijuegos"
+      ],
+      "subtitle": [
+        "Descubre los 31 en LaPreviapp.",
+        "App Store (iPhone) · lapreviapp.com"
+      ],
+      "cta": "Sigue jugando"
+    }
+  ]
+}
