@@ -1,0 +1,43 @@
+{
+  "id": "actionwheel_2026-12-16",
+  "juego": "actionwheel",
+  "descripcion": "Desliza sin mirar y haz el primer reto que te salga. 🎡 Si te toca el del documental, comenta cómo empezaría el tuyo.\n\nDescarga LaPreviapp en la App Store (iPhone) o juega en lapreviapp.com.\n\n#LaPreviapp #ActionWheel #Retos #Fiesta #Amigos #FYP",
+  "source": "LaPreviapp: pantalla ActionWheel, lista RETOS del bundle, índices 1, 3, 22 y 29. El reto 29 se adapta para jugar a solas.",
+  "slides": [
+    {
+      "plantilla": "portada",
+      "titulo": "Te toca un reto",
+      "subtitulo": "Desliza sin mirar. Para y haz el reto de esa tarjeta."
+    },
+    {
+      "plantilla": "resultado",
+      "categoria": "RETOS",
+      "numero": 1,
+      "texto": "Haz una entrada triunfal como si llegaras tarde a tu propia boda."
+    },
+    {
+      "plantilla": "resultado",
+      "categoria": "RETOS",
+      "numero": 3,
+      "texto": "Haz una pose de portada de disco."
+    },
+    {
+      "plantilla": "resultado",
+      "categoria": "RETOS",
+      "numero": 22,
+      "texto": "Cuenta una mentira absurda con total seriedad."
+    },
+    {
+      "plantilla": "resultado",
+      "categoria": "RETOS",
+      "numero": 29,
+      "texto": "Narra lo que estás haciendo ahora como si fuera un documental. Tienes 15 segundos."
+    },
+    {
+      "plantilla": "cta",
+      "titulo": "¿Otra tirada?",
+      "subtitulo": "Gira la Ruleta de Retos en LaPreviapp.",
+      "donde": "App Store (iPhone) · lapreviapp.com"
+    }
+  ]
+}
