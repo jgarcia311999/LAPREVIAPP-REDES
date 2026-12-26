@@ -1,0 +1,43 @@
+{
+  "id": "actionwheel_2026-12-26",
+  "juego": "actionwheel",
+  "descripcion": "Elige un número del 1 al 4 antes de deslizar. Cuando salga tu carta, haz el reto. 🎡 Si te toca el 1, deja tu nombre de villano en comentarios.\n\nDescarga LaPreviapp en la App Store (iPhone) o juega en lapreviapp.com.\n\n#LaPreviapp #ActionWheel #Fiesta #Amigos #FYP",
+  "source": "LaPreviapp: pantalla ActionWheel, lista RETOS del bundle, índices 2, 7, 20 y 24. Adaptaciones de texto para jugar a solas.",
+  "slides": [
+    {
+      "plantilla": "portada",
+      "titulo": "ELIGE DEL 1 AL 4",
+      "subtitulo": "Elige antes de deslizar. Tu carta decide qué reto te toca."
+    },
+    {
+      "plantilla": "resultado",
+      "categoria": "RETOS",
+      "numero": 2,
+      "texto": "Invéntate el nombre que tendrías si fueras un villano."
+    },
+    {
+      "plantilla": "resultado",
+      "categoria": "RETOS",
+      "numero": 7,
+      "texto": "Cuenta tu día como si hubiera sido el mejor de tu vida."
+    },
+    {
+      "plantilla": "resultado",
+      "categoria": "RETOS",
+      "numero": 20,
+      "texto": "Vende tu outfit como si estuviera bien combinado."
+    },
+    {
+      "plantilla": "resultado",
+      "categoria": "RETOS",
+      "numero": 24,
+      "texto": "Da una rueda de prensa para explicar por qué hoy estás tan guapo."
+    },
+    {
+      "plantilla": "cta",
+      "titulo": "¿Otra tirada?",
+      "subtitulo": "Gira la Ruleta de Retos en LaPreviapp.",
+      "donde": "App Store (iPhone) · lapreviapp.com"
+    }
+  ]
+}
